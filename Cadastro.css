@@ -1,0 +1,150 @@
+:root {
+  --bg1: #b59aff;
+  --bgg: #9b8aca40;
+  --bg2: #ffffff;
+  --accent: #5c4c81;
+  --accent-hover: #6200ff;
+  --card-bg: #ffffff;
+  --btn-buy-bg: #6a82fb;
+  --btn-buy-hover: #5144c9;
+  --text: #333;
+
+  --font-text: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-text);
+}
+
+body {
+  background: var(--bgg);
+  color: var(--text);
+  width: 100%;
+  min-height: 100vh;
+}
+
+  
+
+.div {
+  width: 100%;
+  background: var(--accent);
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.div img {
+  height: 80px;
+}
+
+      
+
+
+
+
+
+.div {
+  background-color: var(--accent);
+  color: var(--bg1);
+  text-decoration: none;
+  padding: 30px;
+  margin: 40px 10px;
+  font-size: 14px;
+  text-align: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.div a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.div a {
+  background-color: var(--bgg);
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+  color: inherit;
+  text-decoration: none;
+}
+
+.div a:hover {
+  background-color: var(--accent-hover);
+}
+
+
+
+.container {
+  background: var(--card-bg);
+  width: 447px;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0px 0px 20px #00000015;
+  border: 1px solid #e5e5e5;
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 25px;
+  border: 2px solid var(--accent);
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: var(--accent-hover);
+  box-shadow: 0 0 8px #6200ff66;
+}
+
+button {
+  padding: 12px;
+  background: var(--accent);
+  color: var(--bg2);
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--btn-buy-hover);
+}
+
+#mensagem {
+  margin-top: 15px;
+  padding: 10px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent-hover);
+  background: var(--bg1);
+  border-radius: 8px;
+  border: 2px solid var(--accent);
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}

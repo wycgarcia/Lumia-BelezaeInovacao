@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LumIA - Cadastro</title>
+    <link rel="stylesheet" href="Cadastro.css">
+</head>
+
+<body>
+
+    <div class="div">
+        <img src="LOGO1.png" alt="Logo">
+
+        <a href="sobre.html">Sobre</a>
+        <a href="Inicio.html">Início</a>
+        <a href="LumiAI.html">Explore</a>
+        <a href="Cadastro.html">Cadastre-se</a>
+    </div>
+
+    <br><br><br>
+
+    <center>
+        <div class="container">
+            <h2>Cadastro de Usuário</h2>
+
+            <form id="formCadastro">
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+                <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+                <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+                <button type="submit">Cadastrar</button>
+            </form>
+
+            <p id="mensagem"></p>
+        </div>
+    </center>
+
+    <script src="salvar.js"></script>
+</body>
+</html>

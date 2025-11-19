@@ -1,0 +1,100 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumIA - Beleza e Inovação 🪻</title>
+  <link rel="stylesheet" href="LumIA.css" />
+</head>
+<body>
+
+  <div class="div">
+    <img src="LOGO1.png" alt="Logo">
+
+    <a href="Inicio.html">Inicio</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="Cadastro.html">Cadastre-se</a>
+  </div>
+
+  <br><br>
+
+  <center>
+    <div class="container">
+
+      <h1>Gerador de Sugestões de Maquiagem</h1>
+
+      <label for="pele">Tipo de pele:</label>
+      <select id="pele" name="pele" required>
+        <option value="" disabled selected>Selecione</option>
+        <option value="oleosa">Oleosa</option>
+        <option value="seca">Seca</option>
+        <option value="mista">Mista</option>
+        <option value="normal">Normal</option>
+      </select>
+
+      <label for="cabelo">Tipo de cabelo:</label>
+      <select id="cabelo" name="cabelo" required>
+        <option value="" disabled selected>Selecione</option>
+        <option value="liso">Liso</option>
+        <option value="cacheado">Cacheado</option>
+        <option value="ondulado">Ondulado</option>
+        <option value="crespo">Crespo</option>
+      </select>
+
+      <label for="ocasiao">Ocasião:</label>
+      <select id="ocasiao" name="ocasiao" required>
+        <option value="" disabled selected>Selecione</option>
+        <option value="casamento">Casamento</option>
+        <option value="dia">Dia</option>
+        <option value="noite">Noite</option>
+        <option value="festa">Festa</option>
+      </select>
+
+      <br><br><br>
+
+      <button id="gerarBtn">✨ Gerar Sugestão</button>
+
+      <div class="resultado" id="resultado"></div>
+
+    </div>
+  </center>
+
+<script>
+document.getElementById('gerarBtn').addEventListener('click', function() {
+
+  const pele = document.getElementById("pele").value;
+  const cabelo = document.getElementById("cabelo").value;
+  const ocasiao = document.getElementById("ocasiao").value;
+
+  if (!pele || !cabelo || !ocasiao) {
+    document.getElementById("resultado").innerText = 
+      "Por favor, selecione todas as opções.";
+    return;
+  }
+
+  // Sugestão visível na página
+  const sugestao = `
+Para pele ${pele}, cabelo ${cabelo}, e ocasião ${ocasiao}, recomendamos:
+• Base ideal para seu tipo de pele
+• Sombra combinando com a ocasião
+• Batom adequado
+• Finalize com iluminador ✨
+  `;
+  
+  document.getElementById("resultado").innerText = sugestao;
+
+  // Abre o Pinterest com a busca correspondente
+  const busca = `Maquiagem para pele ${pele}, cabelo ${cabelo}, ocasião ${ocasiao}`;
+  const urlPinterest = `https://www.pinterest.com/search/pins/?q=${encodeURIComponent(busca)}`;
+  
+  window.open(urlPinterest, "_blank");
+});
+</script>
+
+</body>
+</html>
